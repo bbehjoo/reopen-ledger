@@ -467,8 +467,10 @@ def _landing(export_dir: Path, as_of: str, as_of_ms: int, closed: list[dict], ts
     sk = cb.get("skill_vs_50")
     dsk = (baselines.get("daily") or {}).get("skill_vs_50")
     if sk is not None and sk > 0:
-        h1 = '<span>The weekend market</span> <span>barely beats a <span class="accent">coin flip.</span></span>'
-        nums = f"Its odds on the Sunday-night reopen score just {sk:.3f} better than a coin flip's"
+        barely = sk < identity.BARELY_SKILL
+        h1 = (f'<span>The weekend market</span> <span>{"barely " if barely else ""}beats a '
+              f'<span class="accent">coin flip.</span></span>')
+        nums = f"Its odds on the Sunday-night reopen score {'just ' if barely else ''}{sk:.3f} better than a coin flip's"
     else:
         h1 = '<span>The weekend market</span> <span>is a <span class="accent">coin flip.</span></span>'
         nums = "Its odds on the Sunday-night reopen score no better than a coin flip's"

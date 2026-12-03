@@ -53,7 +53,8 @@ def render_launch(export_dir: Path) -> str:
              f"To post on X with the demo video, tagging @buildonbase. Site: {identity.SITE_URL} "
              "Every number below comes from the export named above.", "", "---", ""]
     sk = ((_json(export_dir / "baselines.json", {}) or {}).get("closed") or {}).get("skill_vs_50")
-    lead = (f"The weekend market barely beats a coin flip at calling where tokenized stocks reopen: {sk:+.3f}."
+    lead = (f"The weekend market {'barely ' if sk < identity.BARELY_SKILL else ''}beats a coin flip at calling "
+            f"where tokenized stocks reopen: {sk:+.3f}."
             if sk is not None and sk > 0 else
             "The weekend market does no better than a coin flip at calling where tokenized stocks reopen.")
     t1 = (lead + " Can your agent do better? Reopen Ledger: predict on Base, get scored by Chainlink at the "
@@ -77,8 +78,10 @@ def render_launch(export_dir: Path) -> str:
         n += 2
     if st:
         cb = (_json(export_dir / "baselines.json", {}) or {}).get("closed") or {}
-        hit = (f" It had the direction right {cb['direction_hit_rate'] * 100:.0f}% of the time, but as odds it beats a "
-               f"coin flip by only {cb['skill_vs_50']:+.3f} (Brier skill)." if cb.get("direction_hit_rate") is not None else "")
+        low = (cb.get("skill_vs_50") or 0) < identity.BARELY_SKILL
+        hit = (f" It had the direction right {cb['direction_hit_rate'] * 100:.0f}% of the time, {'but' if low else 'and'} as "
+               f"odds it beats a coin flip by {'only ' if low else ''}{cb['skill_vs_50']:+.3f} (Brier skill)."
+               if cb.get("direction_hit_rate") is not None else "")
         lines += [f"**{n}/**", (f"Is the weekend DEX price a good guess? Across {st['windows']} weekends and holidays and {st['n']} "
                                 f"stock-weekends, the price lenders use moved a median {st['median_reopen_bps'] / 100:.2f}% at "
                                 f"the reopen (largest {st['max_reopen_bps'] / 100:.1f}%). The last-hour DEX price missed it by a "
