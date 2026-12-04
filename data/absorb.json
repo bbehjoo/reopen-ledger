@@ -1,0 +1,837 @@
+{
+ "at_et": "2026-12-03 Thu 02:19 EST",
+ "block": 65459981,
+ "coverage_note": "Lending positions read: Morpho Blue and Aave V4 (Equities Hub). Euler v2 lists one stock collateral vault holding nothing at the snapshot.",
+ "depth_errors": {},
+ "lending_block": 65459981,
+ "lending_totals": {
+  "aave_v4": {
+   "borrowers": 379,
+   "collateral_usd": 19738035.761179,
+   "debt_usd": 8812910.455159
+  },
+  "morpho_blue": {
+   "borrowers": 63,
+   "collateral_usd": 70190.930051,
+   "debt_usd": 22629.329156
+  },
+  "total": {
+   "borrowers": 442,
+   "collateral_usd": 19808226.691229,
+   "debt_usd": 8835539.784315
+  }
+ },
+ "markets": [
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 12836.702491,
+   "debt_usd": 3152.031537,
+   "market": "0xae1a3048",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 20,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 2374.793022,
+   "debt_usd": 817.919065,
+   "market": "0xb4b42dd6",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 20,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 1028.684591,
+   "debt_usd": 363.607953,
+   "market": "0x44b343b5",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 11,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000008bc8786b856e61707c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 41824.948931,
+   "debt_usd": 13372.995454,
+   "market": "0xce983b9e",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 13,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 11858.763228,
+   "debt_usd": 4872.492564,
+   "market": "0xa3913d89",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 16,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 199.661115,
+   "debt_usd": 25.145281,
+   "market": "0xcca091ad",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 3,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 66.404277,
+   "debt_usd": 25.124658,
+   "market": "0x4f9329a8",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 2,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000ab99cfa739e253872b"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.46579,
+   "debt_usd": 0.000992,
+   "market": "0xc819df16",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 1,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000001e800a7f5189430cd0"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.333191,
+   "debt_usd": 0.000993,
+   "market": "0x0cc78b1f",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 1,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.173415,
+   "debt_usd": 0.010659,
+   "market": "0x91360eea",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 1,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xfef5641f",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xa8835b56",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000008bc8786b856e61707c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0x4e8fcfab",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xcf7cced1",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xcce338a2",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb2000000000000000000008bc8786b856e61707c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xaba747cd",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0x5c800e86",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0xb50ecaba",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0x560a19b8",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 0.0,
+   "debt_usd": 0.0,
+   "market": "0x26d61964",
+   "oracle_note": "Chainlink 24/5 feed, no staleness check",
+   "positions": 0,
+   "protocol": "morpho_blue",
+   "status": "read",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 786300.660355,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 1920152.191362,
+   "market": "reserve 0",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 153,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 591774.768277,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 2052502.588051,
+   "market": "reserve 1",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 119,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 6285167.714302,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 5025663.979707,
+   "market": "reserve 2",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 242,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 3967968.33468,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 3605626.922828,
+   "market": "reserve 3",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 110,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb2000000000000000000008bc8786b856e61707c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 361444.331228,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 1804256.32302,
+   "market": "reserve 4",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 79,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb200000000000000000000ab99cfa739e253872b"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 5157703.696929,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 4253991.854343,
+   "market": "reserve 5",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 338,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 1189092.109864,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 2023113.34105,
+   "market": "reserve 6",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 95,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb2000000000000000000001e800a7f5189430cd0"
+  },
+  {
+   "collateral_symbol": null,
+   "collateral_usd": 1398584.145544,
+   "debt_note": "debt of positions using this reserve",
+   "debt_usd": 1195686.697987,
+   "market": "reserve 8",
+   "oracle_note": "Chainlink 24/5 feed via AaveOracle, no staleness check",
+   "positions": 84,
+   "protocol": "aave_v4",
+   "status": "read",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5"
+  }
+ ],
+ "tokens": [
+  {
+   "absorb_5pct_below_usd": {
+    "10": 1863.237633,
+    "20": 12.031435,
+    "5": 2957.901565
+   },
+   "coverage": {
+    "10": null,
+    "20": null,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 1863.237633,
+    "20": 12.031435,
+    "5": 2957.901565
+   },
+   "impact_100k_bps": 160.281137,
+   "impact_10k_bps": 68.890586,
+   "liquidation_flow_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   },
+   "move_1pct_usd": 21054.07631,
+   "move_2pct_usd": 70434.444733,
+   "pools": 1,
+   "positions_liquidatable": {
+    "10": 0,
+    "20": 0,
+    "5": 0
+   },
+   "ref_price": 47.528909,
+   "tier": "no_flags",
+   "token": "0xb20000000000000000000019f6e7c675b73c2e4d",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 39746.653694,
+    "20": 4647.991844,
+    "5": 40046.983783
+   },
+   "coverage": {
+    "10": 314.438613,
+    "20": 41.31175,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 39620.248565,
+    "20": 4535.481678,
+    "5": 40046.983783
+   },
+   "impact_100k_bps": 52.861886,
+   "impact_10k_bps": 1.652719,
+   "liquidation_flow_usd": {
+    "10": 126.40513,
+    "20": 112.510166,
+    "5": 0.0
+   },
+   "move_1pct_usd": 97312.277032,
+   "move_2pct_usd": 146243.774377,
+   "pools": 3,
+   "positions_liquidatable": {
+    "10": 1,
+    "20": 2,
+    "5": 0
+   },
+   "ref_price": 424.417536,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000001e800a7f5189430cd0",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 80006.503428,
+    "20": 11198.563196,
+    "5": 227612.948784
+   },
+   "coverage": {
+    "10": 331.097869,
+    "20": 0.020613,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 79764.863385,
+    "20": -532066.366712,
+    "5": 227612.948784
+   },
+   "impact_100k_bps": 55.238953,
+   "impact_10k_bps": 1.603956,
+   "liquidation_flow_usd": {
+    "10": 241.640043,
+    "20": 543264.929909,
+    "5": 0.0
+   },
+   "move_1pct_usd": 84593.413464,
+   "move_2pct_usd": 148775.094189,
+   "pools": 6,
+   "positions_liquidatable": {
+    "10": 2,
+    "20": 10,
+    "5": 0
+   },
+   "ref_price": 291.605094,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 79093.495792,
+    "20": 36829.943206,
+    "5": 140579.11955
+   },
+   "coverage": {
+    "10": null,
+    "20": null,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 79093.495792,
+    "20": 36829.943206,
+    "5": 140579.11955
+   },
+   "impact_100k_bps": 97.776792,
+   "impact_10k_bps": 6.562118,
+   "liquidation_flow_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   },
+   "move_1pct_usd": 52179.419395,
+   "move_2pct_usd": 96805.685013,
+   "pools": 3,
+   "positions_liquidatable": {
+    "10": 0,
+    "20": 0,
+    "5": 0
+   },
+   "ref_price": 732.782486,
+   "tier": "no_flags",
+   "token": "0xb200000000000000000000397293cb8cda9a10c5",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 8877.568421,
+    "20": 1834.56554,
+    "5": 24015.53747
+   },
+   "coverage": {
+    "10": null,
+    "20": null,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 8877.568421,
+    "20": 1834.56554,
+    "5": 24015.53747
+   },
+   "impact_100k_bps": null,
+   "impact_10k_bps": 82.137897,
+   "liquidation_flow_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   },
+   "move_1pct_usd": 6392.062459,
+   "move_2pct_usd": 12160.61374,
+   "pools": 4,
+   "positions_liquidatable": {
+    "10": 0,
+    "20": 0,
+    "5": 0
+   },
+   "ref_price": 78.115229,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000004884b426556b92883d",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 2666.553643,
+    "20": 1308.904914,
+    "5": 3497.258894
+   },
+   "coverage": {
+    "10": null,
+    "20": null,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 2666.553643,
+    "20": 1308.904914,
+    "5": 3497.258894
+   },
+   "impact_100k_bps": 118.510942,
+   "impact_10k_bps": 38.028238,
+   "liquidation_flow_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   },
+   "move_1pct_usd": 42970.128868,
+   "move_2pct_usd": 91425.434446,
+   "pools": 2,
+   "positions_liquidatable": {
+    "10": 0,
+    "20": 0,
+    "5": 0
+   },
+   "ref_price": 61.315666,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000004aff16039ba04bdfbc",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 116689.062676,
+    "20": 19057.31174,
+    "5": 205909.324488
+   },
+   "coverage": {
+    "10": 357.726284,
+    "20": 0.82863,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 116362.866174,
+    "20": -3941.260922,
+    "5": 205909.324488
+   },
+   "impact_100k_bps": 20.682411,
+   "impact_10k_bps": 0.822526,
+   "liquidation_flow_usd": {
+    "10": 326.196502,
+    "20": 22998.572662,
+    "5": 0.0
+   },
+   "move_1pct_usd": 164504.186759,
+   "move_2pct_usd": 268113.215647,
+   "pools": 7,
+   "positions_liquidatable": {
+    "10": 2,
+    "20": 6,
+    "5": 0
+   },
+   "ref_price": 152.205006,
+   "tier": "no_flags",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 88387.792785,
+    "20": 12890.233733,
+    "5": 139511.303724
+   },
+   "coverage": {
+    "10": 43601.747811,
+    "20": 5763.919329,
+    "5": 68821.004463
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 88385.765624,
+    "20": 12887.997367,
+    "5": 139509.276562
+   },
+   "impact_100k_bps": 61.945387,
+   "impact_10k_bps": 2.416133,
+   "liquidation_flow_usd": {
+    "10": 2.027162,
+    "20": 2.236366,
+    "5": 2.027162
+   },
+   "move_1pct_usd": 85588.030027,
+   "move_2pct_usd": 160647.777382,
+   "pools": 4,
+   "positions_liquidatable": {
+    "10": 1,
+    "20": 2,
+    "5": 1
+   },
+   "ref_price": 140.367201,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 42549.099461,
+    "20": 2237.848619,
+    "5": 93233.055064
+   },
+   "coverage": {
+    "10": null,
+    "20": null,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 42549.099461,
+    "20": 2237.848619,
+    "5": 93233.055064
+   },
+   "impact_100k_bps": 42.305173,
+   "impact_10k_bps": 0.947508,
+   "liquidation_flow_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   },
+   "move_1pct_usd": 96351.122304,
+   "move_2pct_usd": 167815.029179,
+   "pools": 3,
+   "positions_liquidatable": {
+    "10": 0,
+    "20": 0,
+    "5": 0
+   },
+   "ref_price": 644.29255,
+   "tier": "no_flags",
+   "token": "0xb2000000000000000000008bc8786b856e61707c",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 1156.451393,
+    "20": 16.530802,
+    "5": 11490.644294
+   },
+   "coverage": {
+    "10": 0.359511,
+    "20": 0.000561,
+    "5": 8.814572
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": -2060.285596,
+    "20": -29453.776779,
+    "5": 10187.047954
+   },
+   "impact_100k_bps": 32.887834,
+   "impact_10k_bps": 0.976336,
+   "liquidation_flow_usd": {
+    "10": 3216.736988,
+    "20": 29470.307582,
+    "5": 1303.59634
+   },
+   "move_1pct_usd": 132341.93243,
+   "move_2pct_usd": 138519.714958,
+   "pools": 3,
+   "positions_liquidatable": {
+    "10": 2,
+    "20": 4,
+    "5": 1
+   },
+   "ref_price": 475.265915,
+   "tier": "no_flags",
+   "token": "0xb200000000000000000000ab99cfa739e253872b",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 16813.440053,
+    "20": 1033.177036,
+    "5": 64871.709291
+   },
+   "coverage": {
+    "10": 11.085646,
+    "20": 0.031112,
+    "5": 44.295415
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 15296.754384,
+    "20": -32174.804477,
+    "5": 63407.185037
+   },
+   "impact_100k_bps": 74.318844,
+   "impact_10k_bps": 1.182614,
+   "liquidation_flow_usd": {
+    "10": 1516.685669,
+    "20": 33207.981513,
+    "5": 1464.524253
+   },
+   "move_1pct_usd": 74660.566458,
+   "move_2pct_usd": 110603.488814,
+   "pools": 5,
+   "positions_liquidatable": {
+    "10": 3,
+    "20": 9,
+    "5": 1
+   },
+   "ref_price": 350.501679,
+   "tier": "no_flags",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  },
+  {
+   "absorb_5pct_below_usd": {
+    "10": 25963.63665,
+    "20": 8058.943079,
+    "5": 240856.282395
+   },
+   "coverage": {
+    "10": 208477.356693,
+    "20": 43821.185422,
+    "5": null
+   },
+   "flags": [],
+   "headroom_usd": {
+    "10": 25963.51211,
+    "20": 8058.759174,
+    "5": 240856.282395
+   },
+   "impact_100k_bps": 29.807965,
+   "impact_10k_bps": 1.315574,
+   "liquidation_flow_usd": {
+    "10": 0.124539,
+    "20": 0.183905,
+    "5": 0.0
+   },
+   "move_1pct_usd": 124421.501798,
+   "move_2pct_usd": 220609.546409,
+   "pools": 4,
+   "positions_liquidatable": {
+    "10": 1,
+    "20": 2,
+    "5": 0
+   },
+   "ref_price": 262.40081,
+   "tier": "no_flags",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8",
+   "underwater_debt_usd": {
+    "10": 0.0,
+    "20": 0.0,
+    "5": 0.0
+   }
+  }
+ ],
+ "ts_ms": 1796282371800
+}
