@@ -1,0 +1,47 @@
+{
+ "as_of_ms": 1796949600000,
+ "coverage": {
+  "absorb_5pct_below_usd": {
+   "10": 4208.852386,
+   "20": 170.02536,
+   "5": 52994.471924
+  },
+  "liquidation_flow_usd": {
+   "10": 218.906472,
+   "20": 26954.218505,
+   "5": 0.067482
+  },
+  "underwater_debt_usd": {
+   "10": 0.0,
+   "20": 0.0,
+   "5": 0.0
+  }
+ },
+ "depth": {
+  "impact_100k_bps": null,
+  "impact_10k_bps": 2.847424,
+  "move_1pct_usd": 44202.292862,
+  "move_2pct_usd": 61868.874662,
+  "snapshot_block": 68761318
+ },
+ "flags": [],
+ "methods_version": "0.2.0",
+ "official": true,
+ "reference": {
+  "block": 68729819,
+  "feed_proxy": "0x787f13dea48db0897cbcdd985de77809d837f988",
+  "frozen_now": false,
+  "hours_since_update": 3.6835,
+  "updated_ms": 1796936339400,
+  "value": 341.473284
+ },
+ "schema": "callrec-token-feed/v1",
+ "signature": {
+  "alg": "ed25519",
+  "key_id": "44a808d4f03daf32",
+  "sig": "KCTs4swdmXxME7I0sfiYWKaDwGNLTVTXkkqinHLiS69RRCF-03eiMtcTmVYZ5XSHqeLKThpNqxfKJrpPSLI0Cg"
+ },
+ "symbol": "AAPLc",
+ "tier": "no_flags",
+ "token": "0xb200000000000000000000c2e324d24d7eecd1fb"
+}
