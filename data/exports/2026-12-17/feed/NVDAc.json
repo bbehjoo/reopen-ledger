@@ -1,0 +1,47 @@
+{
+ "as_of_ms": 1797512340000,
+ "coverage": {
+  "absorb_5pct_below_usd": {
+   "10": 16868.70216,
+   "20": 5236.936997,
+   "5": 63988.091533
+  },
+  "liquidation_flow_usd": {
+   "10": 24483.212026,
+   "20": 64485.695529,
+   "5": 5.622658
+  },
+  "underwater_debt_usd": {
+   "10": 0.0,
+   "20": 0.0,
+   "5": 0.0
+  }
+ },
+ "depth": {
+  "impact_100k_bps": 12.414135,
+  "impact_10k_bps": 1.463895,
+  "move_1pct_usd": 171791.744181,
+  "move_2pct_usd": 216210.82976,
+  "snapshot_block": 70987013
+ },
+ "flags": [],
+ "methods_version": "0.2.0",
+ "official": true,
+ "reference": {
+  "block": 71599832,
+  "feed_proxy": "0x04689a41629776563e6822f76f2e57d148d28513",
+  "frozen_now": false,
+  "hours_since_update": 0.555,
+  "updated_ms": 1797510342000,
+  "value": 129.667716
+ },
+ "schema": "callrec-token-feed/v1",
+ "signature": {
+  "alg": "ed25519",
+  "key_id": "44a808d4f03daf32",
+  "sig": "wHnIsOnBQ0mvXwOEWd2AB0R2eCvFQLFnfvP6mnPPa_SMjn4vYM3MAMcWqkiixRFsPFUG6xOGMLRvISdajwxVBg"
+ },
+ "symbol": "NVDAc",
+ "tier": "no_flags",
+ "token": "0xb20000000000000000000078ee7ce2fe4908108c"
+}
