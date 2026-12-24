@@ -1,0 +1,269 @@
+{
+ "router_like_threshold": 200,
+ "rows": [
+  {
+   "OV1_round_trip_10m_share": 0.06389,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.06389,
+   "period": "since_2026-08-24",
+   "swaps": 195288,
+   "symbol": "CRCLc",
+   "token": "0xb20000000000000000000019f6e7c675b73c2e4d",
+   "volume_usd": 16614130.64618
+  },
+  {
+   "OV1_round_trip_10m_share": 0.075141,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.075141,
+   "period": "last_7_days",
+   "swaps": 29981,
+   "symbol": "CRCLc",
+   "token": "0xb20000000000000000000019f6e7c675b73c2e4d",
+   "volume_usd": 4944984.452566
+  },
+  {
+   "OV1_round_trip_10m_share": 0.06294,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001075,
+   "either_share": 0.063991,
+   "period": "since_2026-08-24",
+   "swaps": 768754,
+   "symbol": "TSLAc",
+   "token": "0xb2000000000000000000001e800a7f5189430cd0",
+   "volume_usd": 509934589.977267
+  },
+  {
+   "OV1_round_trip_10m_share": 0.05988,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.05988,
+   "period": "last_7_days",
+   "swaps": 47043,
+   "symbol": "TSLAc",
+   "token": "0xb2000000000000000000001e800a7f5189430cd0",
+   "volume_usd": 33135619.131315
+  },
+  {
+   "OV1_round_trip_10m_share": 0.069419,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.000948,
+   "either_share": 0.070304,
+   "period": "since_2026-08-24",
+   "swaps": 798668,
+   "symbol": "GOOGLc",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+   "volume_usd": 972484579.611635
+  },
+  {
+   "OV1_round_trip_10m_share": 0.044033,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.044033,
+   "period": "last_7_days",
+   "swaps": 45124,
+   "symbol": "GOOGLc",
+   "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+   "volume_usd": 63888688.299897
+  },
+  {
+   "OV1_round_trip_10m_share": 0.029145,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001013,
+   "either_share": 0.030101,
+   "period": "since_2026-08-24",
+   "swaps": 1908249,
+   "symbol": "SNDKc",
+   "token": "0xb200000000000000000000397293cb8cda9a10c5",
+   "volume_usd": 1578376474.099946
+  },
+  {
+   "OV1_round_trip_10m_share": 0.047288,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.047288,
+   "period": "last_7_days",
+   "swaps": 103931,
+   "symbol": "SNDKc",
+   "token": "0xb200000000000000000000397293cb8cda9a10c5",
+   "volume_usd": 97125116.98941
+  },
+  {
+   "OV1_round_trip_10m_share": 0.030702,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001636,
+   "either_share": 0.032298,
+   "period": "since_2026-08-24",
+   "swaps": 1767542,
+   "symbol": "MSTRc",
+   "token": "0xb2000000000000000000004884b426556b92883d",
+   "volume_usd": 1195617834.766104
+  },
+  {
+   "OV1_round_trip_10m_share": 0.038716,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.038716,
+   "period": "last_7_days",
+   "swaps": 83477,
+   "symbol": "MSTRc",
+   "token": "0xb2000000000000000000004884b426556b92883d",
+   "volume_usd": 25162690.801379
+  },
+  {
+   "OV1_round_trip_10m_share": 0.062956,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.062956,
+   "period": "since_2026-08-24",
+   "swaps": 195574,
+   "symbol": "INTCc",
+   "token": "0xb2000000000000000000004aff16039ba04bdfbc",
+   "volume_usd": 23660607.57991
+  },
+  {
+   "OV1_round_trip_10m_share": 0.125105,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.125105,
+   "period": "last_7_days",
+   "swaps": 24951,
+   "symbol": "INTCc",
+   "token": "0xb2000000000000000000004aff16039ba04bdfbc",
+   "volume_usd": 5567099.560141
+  },
+  {
+   "OV1_round_trip_10m_share": 0.052374,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001173,
+   "either_share": 0.053472,
+   "period": "since_2026-08-24",
+   "swaps": 1560335,
+   "symbol": "NVDAc",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+   "volume_usd": 1705936907.243287
+  },
+  {
+   "OV1_round_trip_10m_share": 0.042546,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.042546,
+   "period": "last_7_days",
+   "swaps": 113692,
+   "symbol": "NVDAc",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c",
+   "volume_usd": 178151691.076708
+  },
+  {
+   "OV1_round_trip_10m_share": 0.05441,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001815,
+   "either_share": 0.056114,
+   "period": "since_2026-08-24",
+   "swaps": 1079480,
+   "symbol": "SPCXc",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
+   "volume_usd": 773385448.628938
+  },
+  {
+   "OV1_round_trip_10m_share": 0.068707,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.068707,
+   "period": "last_7_days",
+   "swaps": 73207,
+   "symbol": "SPCXc",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
+   "volume_usd": 59286222.342623
+  },
+  {
+   "OV1_round_trip_10m_share": 0.058439,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.00166,
+   "either_share": 0.059928,
+   "period": "since_2026-08-24",
+   "swaps": 895853,
+   "symbol": "METAc",
+   "token": "0xb2000000000000000000008bc8786b856e61707c",
+   "volume_usd": 1156884937.553566
+  },
+  {
+   "OV1_round_trip_10m_share": 0.072985,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 4e-06,
+   "either_share": 0.072985,
+   "period": "last_7_days",
+   "swaps": 56633,
+   "symbol": "METAc",
+   "token": "0xb2000000000000000000008bc8786b856e61707c",
+   "volume_usd": 90718552.747122
+  },
+  {
+   "OV1_round_trip_10m_share": 0.091371,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.000854,
+   "either_share": 0.09213,
+   "period": "since_2026-08-24",
+   "swaps": 464322,
+   "symbol": "MSFTc",
+   "token": "0xb200000000000000000000ab99cfa739e253872b",
+   "volume_usd": 450357663.632808
+  },
+  {
+   "OV1_round_trip_10m_share": 0.120613,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.120613,
+   "period": "last_7_days",
+   "swaps": 25747,
+   "symbol": "MSFTc",
+   "token": "0xb200000000000000000000ab99cfa739e253872b",
+   "volume_usd": 14850347.76738
+  },
+  {
+   "OV1_round_trip_10m_share": 0.089611,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.001262,
+   "either_share": 0.090797,
+   "period": "since_2026-08-24",
+   "swaps": 674851,
+   "symbol": "AAPLc",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb",
+   "volume_usd": 610070022.3335
+  },
+  {
+   "OV1_round_trip_10m_share": 0.14445,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.14445,
+   "period": "last_7_days",
+   "swaps": 29798,
+   "symbol": "AAPLc",
+   "token": "0xb200000000000000000000c2e324d24d7eecd1fb",
+   "volume_usd": 18503004.491681
+  },
+  {
+   "OV1_round_trip_10m_share": 0.063799,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.000843,
+   "either_share": 0.064579,
+   "period": "since_2026-08-24",
+   "swaps": 671778,
+   "symbol": "AMZNc",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8",
+   "volume_usd": 844478849.930987
+  },
+  {
+   "OV1_round_trip_10m_share": 0.12675,
+   "OV2_shared_funding_share": null,
+   "OV3_sandwich_leg_share": 0.0,
+   "either_share": 0.12675,
+   "period": "last_7_days",
+   "swaps": 35193,
+   "symbol": "AMZNc",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8",
+   "volume_usd": 65302052.712293
+  }
+ ]
+}
