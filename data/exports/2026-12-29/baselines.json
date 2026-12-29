@@ -1,0 +1,22 @@
+{
+ "closed": {
+  "brier": 0.218913,
+  "direction_hit_rate": 0.705,
+  "direction_pairs": 200,
+  "on_the_record": false,
+  "pairs": 200,
+  "pairs_void_dex": 28,
+  "skill_vs_50": 0.124346,
+  "windows": 19
+ },
+ "daily": {
+  "brier": 0.255097,
+  "direction_hit_rate": 0.499425,
+  "direction_pairs": 869,
+  "on_the_record": false,
+  "pairs": 871,
+  "pairs_void_dex": 157,
+  "skill_vs_50": -0.020387,
+  "windows": 87
+ }
+}
